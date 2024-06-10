@@ -65,12 +65,16 @@ Indian herbs are a cornerstone of the country's cuisine, offering a wealth of fl
 ### FAQs
 What are some common herbs used in Indian cooking?
 Common herbs include coriander, mint, fenugreek, curry leaves, turmeric, holy basil, ginger, garlic, cumin, and mustard seeds.
+
 What are the health benefits of coriander?
 Coriander aids digestion, reduces inflammation, and is rich in antioxidants, which support heart health.
+
 How is turmeric used medicinally?
 Turmeric contains curcumin, which has anti-inflammatory and antioxidant properties. It's used to treat joint pain, improve brain function, and support skin health.
+
 Can Indian herbs help with digestion?
 Yes, many Indian herbs like mint, ginger, and cumin have digestive properties and can help alleviate bloating and indigestion.
+
 Are there any herbs that help with stress?
 Holy basil (tulsi) is known for its adaptogenic properties, which help the body cope with stress and improve overall well-being.
 
